@@ -23,7 +23,7 @@ def display_word():
     print()
 
 def malicious_attempts(p):
-    result = 5 - p
+    result = 4 - p
     if result > 1:
         print("Please follow rules!")
         print(f"{result} attempts remaining!")
